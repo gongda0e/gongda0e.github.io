@@ -15,7 +15,7 @@
   video: /assets/video/lthoi.mp4
   image: /assets/video/lthoi_poster.jpg
   links:
-    - { name: Paper, url: "https://openreview.net/pdf?id=aSgJgrbgM5" }
+    - { name: arXiv, url: "https://arxiv.org/pdf/2611.40241" }
     - { name: Code, url: "https://github.com/gongda0e/LTHOI" }
     - { name: Website, url: "https://gongda0e.github.io/LTHOI/" }
   abstract: >-
